@@ -1,0 +1,28 @@
+{
+  "name": "porter-crm-pipeline",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-crm-pipeline",
+      "displayName": "CRM & Pipeline by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Review your HubSpot CRM sales pipeline by stage and owner. Identify stalled deals and compare open pipeline value with closed revenue.",
+      "category": "marketing",
+      "tags": [
+        "hubspot",
+        "crm",
+        "sales-pipeline",
+        "pipeline",
+        "deals",
+        "opportunities"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-crm-pipeline-plugin"
+    }
+  ]
+}
