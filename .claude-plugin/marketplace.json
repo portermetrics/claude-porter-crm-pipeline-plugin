@@ -22,7 +22,8 @@
         "opportunities"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-crm-pipeline-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-crm-pipeline-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
