@@ -1,7 +1,7 @@
 {
   "name": "porter-crm-pipeline",
   "displayName": "CRM & Pipeline by Porter Metrics",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "LicenseRef-Proprietary",
   "description": "Review your HubSpot CRM sales pipeline by stage and owner. Identify stalled deals and compare open pipeline value with closed revenue.",
   "author": {
